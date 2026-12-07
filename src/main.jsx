@@ -24,7 +24,7 @@ const projects = [
     type: "FULL-STACK · MERN",
     description: "A learning platform connecting students and instructors, with course workflows, authentication and an integrated payment experience.",
     stack: ["React", "Node.js", "Express", "MongoDB", "Razorpay"],
-    note: "Add your live demo and GitHub repository links in src/main.jsx.",
+    note: "https://marvelous-naiad-b70118.netlify.app/",
     demo: "",
     github: "",
     visual: "skillbridge"
@@ -35,7 +35,7 @@ const projects = [
     type: "FULL-STACK · REAL-TIME SYSTEM",
     description: "A petrol pump management system for tracking fuel inventory, tanker deliveries, workers, sales and operational reports.",
     stack: ["React", "Node.js", "Express", "MongoDB", "Socket.io"],
-    note: "Add your live demo and GitHub repository links in src/main.jsx.",
+    note: "https://jobtrack-xkyz.vercel.app/",
     demo: "",
     github: "",
     visual: "petrolops"
@@ -46,7 +46,7 @@ const projects = [
     type: "RESEARCH · DEEP LEARNING",
     description: "Explored medical image denoising using image-processing techniques and deep-learning approaches as part of a research internship.",
     stack: ["Python", "DWT", "U-Net", "NumPy"],
-    note: "Add a paper, report or repository link if you have one.",
+    note: "https://medical-image-denoising-v2-dmibhdhsmfrywz3enp6rnf.streamlit.app/",
     demo: "",
     github: "",
     visual: "research"
