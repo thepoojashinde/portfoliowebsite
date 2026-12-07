@@ -9,11 +9,11 @@ import "./styles.css";
 // PERSONALISE THIS FILE FIRST: replace the example links and contact details.
 const profile = {
   name: "Pooja Shinde",
-  email: "your.email@example.com",
-  location: "India · Open to remote and Pune opportunities",
-  github: "https://github.com/your-username",
-  linkedin: "https://www.linkedin.com/in/your-linkedin/",
-  substack: "https://yourname.substack.com",
+  email: "poojashindeps213@gmail.com",
+  location: "India · Open to remote or on-site jobs",
+  github: "https://github.com/thepoojashinde",
+  linkedin: "https://www.linkedin.com/in/the-pooja-shinde/",
+  substack: "https://substack.com/@thedumpstersdiary",
   resume: "/resume.pdf", // Add your PDF to the public folder and name it resume.pdf
 };
 
