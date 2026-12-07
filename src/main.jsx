@@ -24,9 +24,9 @@ const projects = [
     type: "FULL-STACK · MERN",
     description: "A learning platform connecting students and instructors, with course workflows, authentication and an integrated payment experience.",
     stack: ["React", "Node.js", "Express", "MongoDB", "Razorpay"],
-    note: "https://marvelous-naiad-b70118.netlify.app/",
-    demo: "",
-    github: "",
+    note: "",
+    demo: "https://marvelous-naiad-b70118.netlify.app/",
+    github: "https://github.com/thepoojashinde/SkillBridge",
     visual: "skillbridge"
   },
   {
@@ -35,9 +35,9 @@ const projects = [
     type: "FULL-STACK · REAL-TIME SYSTEM",
     description: "A petrol pump management system for tracking fuel inventory, tanker deliveries, workers, sales and operational reports.",
     stack: ["React", "Node.js", "Express", "MongoDB", "Socket.io"],
-    note: "https://jobtrack-xkyz.vercel.app/",
-    demo: "",
-    github: "",
+    note: "",
+    demo: "https://petrolops.vercel.app/",
+    github: "https://github.com/thepoojashinde/PetrolOps",
     visual: "petrolops"
   },
   {
@@ -46,9 +46,9 @@ const projects = [
     type: "RESEARCH · DEEP LEARNING",
     description: "Explored medical image denoising using image-processing techniques and deep-learning approaches as part of a research internship.",
     stack: ["Python", "DWT", "U-Net", "NumPy"],
-    note: "https://medical-image-denoising-v2-dmibhdhsmfrywz3enp6rnf.streamlit.app/",
-    demo: "",
-    github: "",
+    note: "",
+    demo: "https://medical-image-denoising-v2-dmibhdhsmfrywz3enp6rnf.streamlit.app/",
+    github: "https://github.com/thepoojashinde/medical-image-denoising-v2",
     visual: "research"
   }
 ];
